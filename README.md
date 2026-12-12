@@ -67,6 +67,20 @@ The dataset contains customer information such as:
 - Monthly and total charges.
 - Payment methods.
 - Customer churn status.
+  
+### Dataset Download
+
+This project uses the IBM Telco Customer Churn sample dataset.
+
+- Dataset Source: IBM
+- Total Records: 7,043
+- Total Columns:21
+- Format: CSV
+
+Download Dataset:[IBM Telco Customer Churn Dataset](https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv)
+
+Download the CSV file and place it in the project folder before running the Python code.
+
 
 Machine Learning Models
 
